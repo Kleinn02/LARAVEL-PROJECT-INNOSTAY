@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Innostay</title>
+</head>
+<body>
+
+  <section class="welcome">
+    <h1>WELCOME BACK AND EXPLORE<br>THE BEAUTY OF OUR ROOMS</h1>
+    <div class="search-bar">
+      <input type="text" id="searchInput" placeholder="Search Rooms">
+      <button onclick="filterCards()">Search</button>
+    </div>
+  </section>
+
+  <div id="roomModal" class="modal" style="display: none;">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal()">&times;</span>
+      <h2 id="modalTitle"></h2>
+      <img id="modalImage" src="" alt="Room Image" style="width:100%; height:350px; object-fit:cover;">
+      <p id="modalPrice"></p>
+      <p id="modalBooked"></p>
+      <p id="modalRating"></p>
+      <a href="booking.html" class="book-now-btn">Book Now</a>
+
+  </div>
+</div>
+
+
+  <section class="destinations">
+    <div class="card" data-room-name="Single Rooms" data-price="₱ 3k" data-booked="30" data-rating="4.9" data-image="images/hotel.png">
+        <div class="discount-badge">16% Off</div>
+        <img src="C:\Users\ant\Downloads\1.jpg" alt="Single Rooms">
+        <div class="card-text">Single Rooms</div>
+        <div class="card-info">
+            <div class="info-item">Price <br><span>₱ 3k</span></div>
+            <div class="info-item">Booked <br><span>30</span></div>
+            <div class="info-item">⭐<br><span>4.9</span></div>
+        </div>
+    </div>
+    
+    
+
+    <div class="card">
+      <div class="discount-badge">16% Off</div>
+      <img src="C:\Users\antonio sargado\Downloads\double.jpg" alt="Presidential Suites">
+      <div class="card-text">Presidential Suites</div>
+      <div class="card-info">
+        <div class="info-item">Price <br><span>₱ 1.5k</span></div>
+        <div class="info-item">Booked <br><span>9</span></div>
+        <div class="info-item">⭐<br><span>4.9</span></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="C:\Users\antonio sargado\Downloads\trple.jpg" alt="Double Rooms">
+      <div class="card-text">Double Rooms</div>
+      <div class="card-info">
+        <div class="info-item">Price <br><span>₱ 5832</span></div>
+        <div class="info-item">Booked <br><span>11</span></div>
+        <div class="info-item">⭐<br><span>5.0</span></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="discount-badge">16% Off</div>
+      <img src="C:\Users\antonio sargado\Downloads\single.png" alt="Standard Rooms">
+      <div class="card-text">Standard Rooms</div>
+      <div class="card-info">
+        <div class="info-item">Price <br><span>₱ 1432</span></div>
+        <div class="info-item">Booked <br><span>20</span></div>
+        <div class="info-item">⭐<br><span>4.9</span></div>
+      </div>
+    </div>
+    <div class="card">
+        <img src="C:\Users\antonio sargado\Downloads\trple.jpg" alt="Double Rooms">
+        <div class="card-text">Single Rooms</div>
+        <div class="card-info">
+          <div class="info-item">Price <br><span>₱ 5832</span></div>
+          <div class="info-item">Booked <br><span>11</span></div>
+          <div class="info-item">⭐<br><span>5.0</span></div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="discount-badge">16% Off</div>
+        <img src="C:\Users\antonio sargado\Downloads\trple.jpg" alt="Double Rooms">
+        <div class="card-text">Penthouse</div>
+        <div class="card-info">
+          <div class="info-item">Price <br><span>₱ 5832</span></div>
+          <div class="info-item">Booked <br><span>13</span></div>
+          <div class="info-item">⭐<br><span>5.0</span></div>
+        </div>
+      </div>
+      <div class="card">
+        <img src="C:\Users\antonio sargado\Downloads\trple.jpg" alt="Double Rooms">
+        <div class="card-text">Deluxe Rooms</div>
+        <div class="card-info">
+          <div class="info-item">Price <br><span>₱ 5832</span></div>
+          <div class="info-item">Booked <br><span>16</span></div>
+          <div class="info-item">⭐<br><span>5.0</span></div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="discount-badge">16% Off</div>
+        <img src="C:\Users\antonio sargado\Downloads\trple.jpg" alt="Double Rooms">
+        <div class="card-text">Single Rooms</div>
+        <div class="card-info">
+          <div class="info-item">Price <br><span>₱ 5832</span></div>
+          <div class="info-item">Booked <br><span>11</span></div>
+          <div class="info-item">⭐<br><span>5.0</span></div>
+        </div>
+      </div>
+      <div class="card">
+        <img src="C:\Users\antonio sargado\Downloads\trple.jpg" alt="Double Rooms">
+        <div class="card-text">Honeymoon Suite</div>
+        <div class="card-info">
+          <div class="info-item">Price <br><span>₱ 5832</span></div>
+          <div class="info-item">Booked <br><span>11</span></div>
+          <div class="info-item">⭐<br><span>5.0</span></div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="discount-badge">20% Off</div>
+        <img src="C:\Users\antonio sargado\Downloads\trple.jpg" alt="Double Rooms">
+        <div class="card-text">Double Rooms</div>
+        <div class="card-info">
+          <div class="info-item">Price <br><span>₱ 5832</span></div>
+          <div class="info-item">Booked <br><span>11</span></div>
+          <div class="info-item">⭐<br><span>5.0</span></div>
+        </div>
+      </div>
+      <div class="card">
+        <img src="C:\Users\antonio sargado\Downloads\trple.jpg" alt="Double Rooms">
+        <div class="card-text">Double Rooms</div>
+        <div class="card-info">
+          <div class="info-item">Price <br><span>₱ 5832</span></div>
+          <div class="info-item">Booked <br><span>11</span></div>
+          <div class="info-item">⭐<br><span>5.0</span></div>
+        </div>
+      </div>
+      <div class="card">
+        <img src="C:\Users\antonio sargado\Downloads\trple.jpg" alt="Double Rooms">
+        <div class="card-text">Double Rooms</div>
+        <div class="card-info">
+          <div class="info-item">Price <br><span>₱ 5832</span></div>
+          <div class="info-item">Booked <br><span>11</span></div>
+          <div class="info-item">⭐<br><span>5.0</span></div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="discount-badge">20% Off</div>
+        <img src="C:\Users\antonio sargado\Downloads\trple.jpg" alt="Double Rooms">
+        <div class="card-text">Double Rooms</div>
+        <div class="card-info">
+          <div class="info-item">Price <br><span>₱ 5832</span></div>
+          <div class="info-item">Booked <br><span>11</span></div>
+          <div class="info-item">⭐<br><span>5.0</span></div>
+        </div>
+      </div>
+      <div class="card">
+        <img src="C:\Users\antonio sargado\Downloads\trple.jpg" alt="Double Rooms">
+        <div class="card-text">Double Rooms</div>
+        <div class="card-info">
+          <div class="info-item">Price <br><span>₱ 5832</span></div>
+          <div class="info-item">Booked <br><span>11</span></div>
+          <div class="info-item">⭐<br><span>5.0</span></div>
+        </div>
+      </div>
+      <div class="card">
+        <img src="C:\Users\antonio sargado\Downloads\trple.jpg" alt="Double Rooms">
+        <div class="card-text">Quadruple room</div>
+        <div class="card-info">
+          <div class="info-item">Price <br><span>₱ 5832</span></div>
+          <div class="info-item">Booked <br><span>11</span></div>
+          <div class="info-item">⭐<br><span>5.0</span></div>
+        </div>
+      </div>
+      <div class="card">
+        <img src="C:\Users\antonio sargado\Downloads\trple.jpg" alt="Double Rooms">
+        <div class="card-text">HollyWood Twin Rooms</div>
+        <div class="card-info">
+          <div class="info-item">Price <br><span>₱ 5832</span></div>
+          <div class="info-item">Booked <br><span>11</span></div>
+          <div class="info-item">⭐<br><span>5.0</span></div>
+        </div>
+      </div>
+      <div class="card">
+        <img src="C:\Users\antonio sargado\Downloads\trple.jpg" alt="Double Rooms">
+        <div class="card-text">Bridal suites</div>
+        <div class="card-info">
+          <div class="info-item">Price <br><span>₱ 5832</span></div>
+          <div class="info-item">Booked <br><span>11</span></div>
+          <div class="info-item">⭐<br><span>5.0</span></div>
+        </div>
+      </div>
+      <div class="card">
+        <img src="C:\Users\antonio sargado\Downloads\trple.jpg" alt="Double Rooms">
+        <div class="card-text">Bridal suites</div>
+        <div class="card-info">
+          <div class="info-item">Price <br><span>₱ 5832</span></div>
+          <div class="info-item">Booked <br><span>16</span></div>
+          <div class="info-item">⭐<br><span>4.7</span></div>
+        </div>
+      </div>
+  </section>
+    
+</body>
+</html>
+<style>* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: 'Arial', sans-serif;
+    color: rgb(243, 235, 235);
+  }
+
+  .welcome {
+    text-align: center;
+    padding: 50px 20px;
+    background: rgba(0, 0, 0, 0.6);
+  }
+
+  .welcome h1 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+  }
+
+  .search-bar {
+    margin-top: 20px;
+  }
+
+  .search-bar input {
+    padding: 10px;
+    width: 300px;
+    border: none;
+    border-radius: 5px;
+  }
+
+  .search-bar button {
+    padding: 10px 20px;
+    background-color: #9fffc0;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-left: 10px;
+    color: black;
+    font-weight: bold;
+  }
+
+  .destinations {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 40px 20px;
+    gap: 20px;
+  }
+
+  .card {
+    position: relative;
+    background: rgba(0, 0, 0, 0.5);
+    border-radius: 10px;
+    overflow: hidden;
+    width: 250px;
+    text-align: center;
+  }
+
+  .card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+  }
+
+  .discount-badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: #4CAF50;
+    color: white;
+    padding: 3px 8px;
+    font-size: 0.8rem;
+    border-radius: 5px;
+  }
+
+  .card-text {
+    padding: 10px;
+    font-size: 1.1rem;
+    background: #333;
+  }
+
+  .card-info {
+    display: flex;
+    justify-content: space-around;
+    background: #222;
+    padding: 10px;
+  }
+
+  .info-item {
+    text-align: center;
+    font-size: 0.9rem;
+  }
+
+  .info-item span {
+    display: block;
+    margin-top: 5px;
+    font-weight: bold;
+    color: #ffc107; /* gold color for price and rating */
+  }
+
+  .book-now-btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 25px;
+  background-color: #656bc9;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 5px;
+  transition: background 0.3s;
+}
+
+.book-now-btn:hover {
+  background-color: #45a082;
+}
+
+  /* Modal Styles */
+.modal {
+  display: none; /* Hidden by default */
+  position: fixed;
+  z-index: 1; /* Sit on top */
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto; /* Enable scroll if needed */
+  background-color: rgba(0, 0, 0, 0.4); /* Black background with transparency */
+}
+
+.modal-content {
+  background-color: #7e7979;
+  margin: 15% auto;
+  padding: 50px;
+  border: 1px solid #888;
+  width: 100%;
+  max-width: 500px;
+  text-align: center;
+}
+
+.close {
+  color: #aaa;
+  float: right;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.close:hover,
+.close:focus {
+  color: black;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+</style>
+
+
+
+/************************* Reviews Section *****************************/
+
+<style>
+    .reviews {
+        background-color: #f7f7f7;
+        padding: 60px 20px;
+        text-align: center;
+    }
+
+    .reviews h2 {
+        font-size: 2em;
+        margin-bottom: 30px;
+    }
+
+    .review-cards {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .review-card {
+        background: white;
+        border-radius: 10px;
+        padding: 20px;
+        max-width: 300px;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        text-align: center;
+    }
+
+    .review-card img {
+        width: 100%;
+        height: 150px;
+        object-fit: cover;
+        border-radius: 8px;
+    }
+
+    .review-card p {
+        margin: 15px 0;
+        font-size: 0.95em;
+    }
+
+    .review-card span {
+        display: inline-block;
+        margin-top: 10px;
+        background-color: #ffd700;
+        padding: 5px 10px;
+        border-radius: 20px;
+        font-weight: bold;
+    }
+
+    /* Manage Booking Section */
+    .manage-booking {
+        background-color: #3498db;
+        padding: 40px 20px;
+        text-align: center;
+    }
+
+    .manage-booking button {
+        background-color: white;
+        color: #3498db;
+        font-size: 1em;
+        padding: 15px 30px;
+        border: none;
+        border-radius: 8px;
+        font-weight: bold;
+        cursor: pointer;
+    }
+
+    .manage-booking button:hover {
+        background-color: #00c3ff;
+        color: white;
+    }
+
+    /* Footer Section */
+    .footer {
+        background-color: #222;
+        color: white;
+        padding: 50px 20px 20px;
+    }
+
+    .footer-container {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-around;
+        gap: 30px;
+    }
+
+    .footer-section h3 {
+        margin-bottom: 20px;
+        font-size: 1.5em;
+    }
+
+    .footer-section a {
+        font-size: 0.95em;
+        color: #ccc;
+        text-decoration: none;
+    }
+
+    .footer-section ul {
+        list-style: none;
+        padding: 0;
+    }
+
+    .footer-section ul li {
+        margin-bottom: 10px;
+    }
+
+    .footer-section a:hover {
+        color: #00c3ff;
+    }
+
+    .social-icons {
+        margin-top: 10px;
+    }
+
+    .social-icons a img {
+        width: 25px;
+        margin-right: 10px;
+    }
+
+    /* Footer Bottom */
+    .footer-bottom {
+        text-align: center;
+        margin-top: 40px;
+        font-size: 0.85em;
+        border-top: 1px solid #444;
+        padding-top: 20px;
+    }
+    </style>
+<script>
+     const searchInput = document.getElementById("searchInput");
+
+searchInput.addEventListener("input", function () {
+  const filter = searchInput.value.toLowerCase();
+  const cards = document.querySelectorAll(".card");
+
+  cards.forEach(card => {
+    const roomName = card.querySelector(".card-text").textContent.toLowerCase();
+    if (roomName.includes(filter)) {
+      card.style.display = "block";
+    } else {
+      card.style.display = "none";
+    }
+  });
+});
+    
+
+    document.querySelectorAll('.card').forEach(card => {
+      card.addEventListener('click', () => {
+        const title = card.querySelector('.card-text').textContent;
+        const image = card.querySelector('img').src;
+        const price = card.querySelector('.info-item:nth-child(1) span').textContent;
+        const booked = card.querySelector('.info-item:nth-child(2) span').textContent;
+        const rating = card.querySelector('.info-item:nth-child(3) span').textContent;
+
+        document.getElementById('modalTitle').textContent = title;
+        document.getElementById('modalImage').src = image;
+        document.getElementById('modalPrice').textContent = `Price: ${price}`;
+        document.getElementById('modalBooked').textContent = `Booked: ${booked}`;
+        document.getElementById('modalRating').textContent = `Rating: ${rating}`;
+
+        document.getElementById('roomModal').style.display = 'block';
+      });
+    });
+
+    function closeModal() {
+      document.getElementById('roomModal').style.display = 'none';
+    }
+  </script>
+
+  <style>
+    .modal {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0,0,0,0.7);
+      justify-content: center;
+      align-items: center;
+    
+    }
+
+    .modal-content {
+      background: #fff;
+      color: #000;
+      padding: 20px;
+      border-radius: 10px;
+      width: 30%;
+      max-width: 500px;
+      margin: auto;
+      position: relative;
+      margin-top: 350PX;
+    }
+
+    .close {
+      position: absolute;
+      top: 10px;
+      right: 15px;
+      font-size: 1.5em;
+      cursor: pointer;
+    }
+  </style>
+
